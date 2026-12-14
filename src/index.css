@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --oiji-obsidian: #09070f;
+  --oiji-surface: #120e1e;
+  --oiji-indigo: #2d1b69;
+  --oiji-amethyst: #4a2c8a;
+  --oiji-plum: #6b3fa0;
+  --oiji-violet: #845cbc;
+  --oiji-lavender: #b99ae1;
+  --oiji-silk: #f5f0fc;
+}
+
+body {
+  margin: 0;
+  background-color: var(--oiji-obsidian);
+  color: var(--oiji-silk);
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
